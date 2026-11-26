@@ -1,5 +1,7 @@
 # DuskMoon Elements
 
+> **This project has moved to [Duskmoon Web](https://github.com/duskmoon-dev/duskmoon-web).**
+
 [![CI](https://github.com/duskmoon-dev/duskmoon-elements/actions/workflows/ci.yml/badge.svg)](https://github.com/duskmoon-dev/duskmoon-elements/actions/workflows/ci.yml)
 [![Release](https://github.com/duskmoon-dev/duskmoon-elements/actions/workflows/release.yml/badge.svg)](https://github.com/duskmoon-dev/duskmoon-elements/actions/workflows/release.yml)
 [![@duskmoon-dev/elements](https://img.shields.io/npm/v/@duskmoon-dev/elements?label=%40duskmoon-dev%2Felements)](https://www.npmjs.com/package/@duskmoon-dev/elements)
